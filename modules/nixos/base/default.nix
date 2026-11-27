@@ -6,6 +6,7 @@
     ./audio.nix
     ./bluetooth.nix
     ./boot.nix
+    ./flatpak.nix
     ./fonts.nix
     ./i18n.nix
     ./networking.nix

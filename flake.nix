@@ -27,6 +27,10 @@
       url = "github:numtide/llm-agents.nix";
       inputs.nixpkgs.follows = "nixpkgs";
     };
+
+    nix-flatpak = {
+      url = "github:gmodena/nix-flatpak/?ref=latest";
+    };
   };
 
   outputs =
@@ -36,6 +40,7 @@
       home-manager,
       disko,
       qylock,
+      nix-flatpak,
       ...
     }:
     {
@@ -46,6 +51,7 @@
 
             disko.nixosModules.disko
             qylock.nixosModules.default
+            nix-flatpak.nixosModules.nix-flatpak
             home-manager.nixosModules.home-manager
             {
               home-manager = {
