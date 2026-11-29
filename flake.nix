@@ -31,6 +31,8 @@
     nix-flatpak = {
       url = "github:gmodena/nix-flatpak/?ref=latest";
     };
+
+    noctalia.url = "github:noctalia-dev/noctalia/cachix";
   };
 
   outputs =
@@ -41,6 +43,7 @@
       disko,
       qylock,
       nix-flatpak,
+      noctalia,
       ...
     }:
     {

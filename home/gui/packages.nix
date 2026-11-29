@@ -7,7 +7,6 @@
     fuzzel
     localsend
     papers
-    swaybg
     wl-clipboard
     xwayland-satellite
   ];

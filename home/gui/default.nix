@@ -7,12 +7,13 @@
     ./browsers.nix
     ./fcitx5.nix
     ./kitty.nix
+    ./noctalia.nix
     ./packages.nix
 
     ./editors
     ./niri
-    ./quickshell
-    ./waybar
+    # ./quickshell
+    # ./waybar
   ];
 
   xdg.userDirs = {
