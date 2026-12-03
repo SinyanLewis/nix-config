@@ -1,5 +1,6 @@
 {
   description = "Lewis's NixOS configuration";
+
   inputs = {
     nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 
@@ -32,7 +33,7 @@
       url = "github:gmodena/nix-flatpak/?ref=latest";
     };
 
-    noctalia.url = "github:noctalia-dev/noctalia/cachix";
+    noctalia.url = "github:noctalia-dev/noctalia";
   };
 
   outputs =
